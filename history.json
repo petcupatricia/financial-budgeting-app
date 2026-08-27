@@ -1,0 +1,174 @@
+[
+  {
+    "time": "2026-03-05 14:39:54",
+    "action": "ADD",
+    "value": 20.0,
+    "desc": "",
+    "total": 40.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-05 14:50:07",
+    "action": "ADD",
+    "value": 10,
+    "desc": "",
+    "total": 30.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-05 14:50:09",
+    "action": "ADD",
+    "value": 50,
+    "desc": "",
+    "total": 80.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-05 14:50:14",
+    "action": "ADD",
+    "value": 420.0,
+    "desc": "",
+    "total": 500.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-05 15:24:00",
+    "action": "ADD",
+    "value": 20,
+    "desc": ""
+  },
+  {
+    "time": "2026-03-05 15:24:01",
+    "action": "ADD",
+    "value": 20,
+    "desc": ""
+  },
+  {
+    "time": "2026-03-11 17:39:54",
+    "action": "ADD",
+    "value": 10,
+    "desc": "",
+    "total": 30.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-11 17:39:55",
+    "action": "ADD",
+    "value": 20,
+    "desc": "",
+    "total": 50.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-11 17:40:29",
+    "action": "ADD",
+    "value": 20,
+    "desc": "",
+    "total": 70.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-11 17:40:30",
+    "action": "ADD",
+    "value": 20,
+    "desc": "",
+    "total": 90.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-11 17:40:37",
+    "action": "ADD",
+    "value": 410.0,
+    "desc": "",
+    "total": 500.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-11 18:35:24",
+    "action": "RESET",
+    "value": 0,
+    "desc": "",
+    "total": 0.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-16 17:29:59",
+    "action": "ADD",
+    "value": 20,
+    "desc": "",
+    "total": 40.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-16 17:30:00",
+    "action": "ADD",
+    "value": 50,
+    "desc": "",
+    "total": 90.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:55",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 45.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:55",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 70.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:56",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 95.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:56",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 120.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:57",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 145.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:57",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 170.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:57",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 195.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-04-03 12:26:57",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "",
+    "total": 220.0,
+    "goal": 500.0
+  }
+]

@@ -1,0 +1,240 @@
+[
+  {
+    "time": "2026-03-04 23:01:01",
+    "action": "ADD",
+    "value": 50,
+    "total": 50.0,
+    "needs": 25.0,
+    "wants": 15.0,
+    "savings": 10.0,
+    "goal": 500
+  },
+  {
+    "time": "2026-03-04 23:01:06",
+    "action": "SAVE",
+    "value": 50.0,
+    "total": 50.0,
+    "needs": 25.0,
+    "wants": 15.0,
+    "savings": 10.0,
+    "goal": 500
+  },
+  {
+    "time": "2026-03-04 23:01:10",
+    "action": "RESET",
+    "value": 0,
+    "total": 0.0,
+    "needs": 0.0,
+    "wants": 0.0,
+    "savings": 0.0,
+    "goal": 500
+  },
+  {
+    "time": "2026-03-04 23:01:14",
+    "action": "SET_GOAL",
+    "value": 500.0,
+    "total": 0.0,
+    "needs": 0.0,
+    "wants": 0.0,
+    "savings": 0.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:16",
+    "action": "SET_GOAL",
+    "value": 500.0,
+    "total": 0.0,
+    "needs": 0.0,
+    "wants": 0.0,
+    "savings": 0.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:18",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 25.0,
+    "needs": 12.5,
+    "wants": 7.5,
+    "savings": 5.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:22",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 50.0,
+    "needs": 25.0,
+    "wants": 15.0,
+    "savings": 10.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:23",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 75.0,
+    "needs": 37.5,
+    "wants": 22.5,
+    "savings": 15.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:24",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 100.0,
+    "needs": 50.0,
+    "wants": 30.0,
+    "savings": 20.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:25",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 125.0,
+    "needs": 62.5,
+    "wants": 37.5,
+    "savings": 25.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:25",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 150.0,
+    "needs": 75.0,
+    "wants": 45.0,
+    "savings": 30.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:25",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 175.0,
+    "needs": 87.5,
+    "wants": 52.5,
+    "savings": 35.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:25",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 200.0,
+    "needs": 100.0,
+    "wants": 60.0,
+    "savings": 40.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:26",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 225.0,
+    "needs": 112.5,
+    "wants": 67.5,
+    "savings": 45.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:26",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 250.0,
+    "needs": 125.0,
+    "wants": 75.0,
+    "savings": 50.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:26",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 275.0,
+    "needs": 137.5,
+    "wants": 82.5,
+    "savings": 55.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:26",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 300.0,
+    "needs": 150.0,
+    "wants": 90.0,
+    "savings": 60.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:26",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 325.0,
+    "needs": 162.5,
+    "wants": 97.5,
+    "savings": 65.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:26",
+    "action": "ADD",
+    "value": 25.0,
+    "total": 350.0,
+    "needs": 175.0,
+    "wants": 105.0,
+    "savings": 70.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:31",
+    "action": "ADD",
+    "value": 150.0,
+    "total": 500.0,
+    "needs": 250.0,
+    "wants": 150.0,
+    "savings": 100.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:35",
+    "action": "ADD",
+    "value": 150.0,
+    "total": 650.0,
+    "needs": 325.0,
+    "wants": 195.0,
+    "savings": 130.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-04 23:01:37",
+    "action": "ADD",
+    "value": 150.0,
+    "total": 800.0,
+    "needs": 400.0,
+    "wants": 240.0,
+    "savings": 160.0,
+    "goal": 500.0
+  },
+  {
+    "time": "2026-03-16 17:28:53",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "cash"
+  },
+  {
+    "time": "2026-03-16 17:28:55",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "card"
+  },
+  {
+    "time": "2026-03-16 17:28:59",
+    "action": "ADD",
+    "value": 25.0,
+    "desc": "cash"
+  }
+]
